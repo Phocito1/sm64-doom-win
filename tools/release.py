@@ -1,5 +1,5 @@
 """Puts the Windows download together in build/release: a folder and a zip, the trailer, checksums and a virus scan with Windows Defender.
-Run emulator/build.sh and play/build.py before. The game itself comes finished from the download of sm64-doom-n64 (config.json, "game"): the input files, the program that starts the cartridge, and Freedoom's licence and credits.
+Run emulator/build.sh and play/build.py before. The game itself comes finished from the download of sm64-doom-n64-emuonly4controller (config.json, "game"): the input files, the program that starts the cartridge, and Freedoom's licence and credits.
 
     python tools/release.py [--version 1.1] [--no-scan]
 """

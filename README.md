@@ -4,7 +4,7 @@ A first-person shooter that runs inside **Super Mario 64**, on an unmodified US 
 
 **All you need is your own copy of Super Mario 64, the US version, as a ROM file.** It is not included, here or in the download.
 
-> This repository has the Windows program and the emulator in it. The game itself, the code that runs on the N64 and the controller input files are in [sm64-doom-n64](https://github.com/Phocito1/sm64-doom-n64).
+> This repository has the Windows program and the emulator in it. The game itself, the code that runs on the N64 and the controller input files are in [sm64-doom-n64-emuonly4controller](https://github.com/Phocito1/sm64-doom-n64-emuonly4controller).
 
 ## Play it
 1. Download `Coin-Operated-1.1-windows.zip` from the releases and unpack the whole folder.
@@ -46,7 +46,7 @@ You need MSYS2 (UCRT64) with git, patch, clang and cmake, and Python 3.12. Copy 
 |---|---|
 | `bash emulator/build.sh` (MSYS2) | the emulator, `build/n64.dll`. It downloads ares v148 and applies our patch |
 | `python play/build.py` | `build/Coin Operated.exe`, and `build/play.exe` for the command line |
-| `python tools/release.py` | the download, with checksums and a virus scan. The episodes come from the download of sm64-doom-n64 |
+| `python tools/release.py` | the download, with checksums and a virus scan. The episodes come from the download of sm64-doom-n64-emuonly4controller |
 
 | Folder | |
 |---|---|
@@ -54,7 +54,7 @@ You need MSYS2 (UCRT64) with git, patch, clang and cmake, and Python 3.12. Copy 
 | `play/` | the player |
 | `tools/` | puts the download together |
 
-`play.exe --help` lists the options. It plays any input file of sm64-doom-n64.
+`play.exe --help` lists the options. It plays any input file of sm64-doom-n64-emuonly4controller.
 
 ## Licence and rights
 - Our own code and texts are under the [MIT licence](LICENSE). The ares code quoted in `emulator/ares-v148.patch` keeps [its own](emulator/LICENSE-ares.txt). The programs inside the download have their licences in the folder `licenses`.

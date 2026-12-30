@@ -6,7 +6,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 FILE = ROOT / "config.json"
 NEEDS = {
     "ucrt64": "the folder ucrt64/bin of MSYS2 with clang", "rom": "an unmodified Super Mario 64 (US) as .z64 file (only for release.py, which looks that nothing of it gets into the download)",
-    "game": "the unpacked download of sm64-doom-n64, with the folders episodes and program (only for release.py)", "trailer": "the trailer, from tools/trailer.py of sm64-doom-n64 (only for release.py)",
+    "game": "the unpacked download of sm64-doom-n64-emuonly4controller, with the folders episodes and program (only for release.py)", "trailer": "the trailer, from tools/trailer.py of sm64-doom-n64-emuonly4controller (only for release.py)",
 }
 
 

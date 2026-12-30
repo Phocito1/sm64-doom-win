@@ -1,6 +1,6 @@
 {
   "ucrt64": "C:/msys64/ucrt64/bin",
   "rom": "C:/path/to/Super Mario 64 (US).z64",
-  "game": "../sm64-doom-n64/build/release/Coin-Operated-1.1-n64",
-  "trailer": "../sm64-doom-n64/build/Coin-Operated-trailer.mp4"
+  "game": "../sm64-doom-n64-emuonly4controller/build/release/Coin-Operated-1.1-n64",
+  "trailer": "../sm64-doom-n64-emuonly4controller/build/Coin-Operated-trailer.mp4"
 }
