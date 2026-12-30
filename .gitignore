@@ -1,0 +1,35 @@
+# Built files and other people's sources: never commit
+build/
+external/
+
+# Game data and save states: never commit
+*.wad
+*.WAD
+*.z64
+*.n64
+*.v64
+*.rom
+*.eep
+*.sra
+*.state
+*.m64
+*.n64replay
+*.ram
+*.bin
+
+# Films, music and pictures
+*.mp4
+*.wav
+*.mid
+*.png
+*.bmp
+
+# Programs
+*.exe
+*.dll
+*.o
+*.elf
+__pycache__/
+*.pyc
+.claude/
+/config.json

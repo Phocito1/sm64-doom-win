@@ -1,0 +1,23 @@
+#include <winver.h>
+1 ICON "../build/coin.ico"
+1 24 "play.manifest"
+1 VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Coin Operated"
+      VALUE "ProductName", "Coin Operated"
+      VALUE "FileVersion", "1.1"
+      VALUE "ProductVersion", "1.1"
+      VALUE "OriginalFilename", "Coin Operated.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
